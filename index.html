@@ -204,7 +204,7 @@ P.forEach(p=>{
  <div class="top"><div class="pic"><span class="tag">${p.tag}</span>${p.alt?`<div class="drv"><button aria-pressed="false" data-s="${p.alt}">2WD</button><button aria-pressed="true" data-s="${p.img}">4WD</button></div>`:""}<img src="images/${p.img}.webp" alt="Kubota ${p.n}" loading="lazy"></div>
  <dl class="specs">${p.s.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join("")}</dl></div>
  <div class="in"><p class="blurb">${p.b}</p>
- <div class="acts"><a class="btn" href="${p.ph}">Enquire</a>${p.pdf?`<a class="l" href="brochures/${p.pdf}.pdf" target="_blank" rel="noopener">Brochure (PDF) →</a>`:""}</div></div>`;
+ <div class="acts"><a class="btn" href="${p.ph}">Enquire</a>${p.pdf?`<a class="l" href="brochure/${p.pdf}.pdf" target="_blank" rel="noopener">Brochure (PDF) →</a>`:""}</div></div>`;
  grid.appendChild(c);
 });
 grid.addEventListener("click",e=>{
