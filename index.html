@@ -207,6 +207,12 @@ P.forEach(p=>{
  <div class="acts"><a class="btn" href="${p.ph}">Enquire</a>${p.pdf?`<a class="l" href="brochure/${p.pdf}.pdf" target="_blank" rel="noopener">Brochure (PDF) →</a>`:""}</div></div>`;
  grid.appendChild(c);
 });
+ P.forEach((p,i)=>{
+ if(!p.alt)return;
+ const t=new Image();
+ t.onerror=()=>{const d=grid.children[i].querySelector(".drv");if(d)d.remove()};
+ t.src="images/"+p.alt+".webp";
+});
 grid.addEventListener("click",e=>{
  const b=e.target.closest(".drv button");if(!b)return;
  const pic=b.closest(".pic");
